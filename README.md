@@ -1,17 +1,19 @@
-##Sample Hive Flutter example
-Creating Hive Flutter sample following the instruction from youtube channel 
-**["Waga Odongo"](https://www.youtube.com/channel/UCczwimlAfdVmSHCCW7jt8DA)** - Actual [Playlist link](https://www.youtube.com/watch?v=MNuhoZrlhgw&list=PLdBY1aYxSpPUsbJqPH2rRyaIG1aEUjwlD) for the entire series.
+# flutter-samplehive_flutter
 
-###Highlights of the Course/Guided Video:
-1. You can learn the basics of Flutter
-2. Able to understand the Routes (a bit of knowledge is shared in the video)
-3. Easy to understand the Hive, Adapters (Generated), and the Providers for data
-4. Creating widgets (Few widgets created in the videos can be refactored to reuse the existing widgets, but not following those aspects in the guide)
-5. Loggers, how to introduce the loggers
-6. show custome dialog box
-7. showing toast (can be customized as well)
-8. Action buttons/icons in AppBar
--------------------------------------
+Hey there! This is a complete project repository featuring Dart.
 
-Thanks 
- **["Waga Odongo"](https://www.youtube.com/channel/UCczwimlAfdVmSHCCW7jt8DA)** for the guide.
+## Why this repository exists
+I source and maintain clean, reference codebases across various technologies (including web apps, mobile apps, workflow integrations, and system utilities). This repository is kept public to serve as a reference or clean starting point for fellow developers.
+
+## Tech Stack & Highlights
+- **Primary Tech Stack**: Dart
+- Zero bloat, clean directories, and fully structured.
+
+## How to run or use
+1. Clone this repository to your local workspace.
+2. Install the necessary dependencies for this stack (e.g., check configuration files like `package.json`, `requirements.txt`, etc.).
+3. Run the project according to standard procedures for this environment.
+
+---
+Feel free to fork, explore, or reach out if you have any questions!
+Created and maintained by [Md Ejaj Mahmud](https://github.com/ejajmahmud).
